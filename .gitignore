@@ -1,0 +1,5 @@
+# local ignores - glitch-log-pulse
+Thumbs.db
+.idea/
+*.tar.gz
+.env
