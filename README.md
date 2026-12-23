@@ -1,0 +1,1 @@
+Parses mount points from a YAML file to track inode pressure on MIDI sample volumes and renders a plain markdown table with no ANSI color by default.
